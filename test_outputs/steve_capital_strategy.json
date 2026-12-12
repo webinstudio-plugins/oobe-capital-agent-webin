@@ -1,0 +1,114 @@
+{
+  "schema": "steve-capital-strategy/v1",
+  "name": "Aegis Balanced Solana Carry & MultiHopper Treasury Agent",
+  "author": "Webin Studio (support@webinstudio.co.kr)",
+  "platform": "https://steve.oobeprotocol.ai/",
+  "sapProgramId": "SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ",
+  "agentWallet": "8aR6ReQTzXCfJfhV7gSbgtxKbVzec6RVURruqUHSb1SZ",
+  "minRecommendedFundingUsdc": 25,
+  "mandate": {
+    "riskProfile": "balanced",
+    "maxSlippageBps": 50,
+    "maxPriceImpactPct": 0.35,
+    "minStableReservePct": 25,
+    "maxSinglePositionPct": 40,
+    "maxSingleTxUsd": 450,
+    "maxDailySpendUsd": 850,
+    "maxDailyX402BudgetUsd": 1,
+    "circuitBreakerDrawdownPct": 4,
+    "allowImpermanentLoss": false,
+    "allowedProtocols": [
+      "kamino-lend",
+      "jito-liquid-staking",
+      "marinade-liquid-staking",
+      "jupiter",
+      "orca-dex",
+      "raydium-amm",
+      "meteora-dlmm",
+      "multihopper",
+      "oobe-sap-mcp"
+    ]
+  },
+  "targetConvictions": [
+    {
+      "bucket": "Kamino Stable Carry (PYUSD/USDC)",
+      "targetWeightPct": 35,
+      "protocol": "kamino-lend",
+      "ilRisk": "none"
+    },
+    {
+      "bucket": "Liquid Staking Primary (mSOL/JitoSOL)",
+      "targetWeightPct": 22,
+      "protocol": "marinade-liquid-staking",
+      "ilRisk": "none"
+    },
+    {
+      "bucket": "Liquid Staking Diversifier (JitoSOL)",
+      "targetWeightPct": 15,
+      "protocol": "jito-liquid-staking",
+      "ilRisk": "none"
+    },
+    {
+      "bucket": "USDC Treasury Reserve Buffer",
+      "targetWeightPct": 28,
+      "protocol": "steve-capital-vault",
+      "ilRisk": "none"
+    }
+  ],
+  "subAgents": [
+    {
+      "name": "yield-scout",
+      "role": "Scans Kamino/Jito/Marinade/Orca/Raydium/Meteora TVL & organic APY",
+      "permissions": [
+        "read-only-market-data",
+        "propose-rebalance"
+      ],
+      "vaultSpendCapUsd": 0
+    },
+    {
+      "name": "execution-swap",
+      "role": "Routes approved allocations via Jupiter Swap v1 under <=50 bps slippage",
+      "permissions": [
+        "jupiter-swap",
+        "kamino-deposit"
+      ],
+      "vaultSpendCapUsd": 450
+    },
+    {
+      "name": "risk-sentinel",
+      "role": "Deterministic mandate verifier + circuit breaker + SHA-256 audit logger",
+      "permissions": [
+        "veto-action",
+        "halt-circuit-breaker",
+        "sap-ledger-attest"
+      ],
+      "vaultSpendCapUsd": 1
+    },
+    {
+      "name": "treasury-router",
+      "role": "Executes TRM-screened 3-hop profit sweeps via MultiHopper MCP",
+      "permissions": [
+        "multihopper-estimate",
+        "multihopper-transfer"
+      ],
+      "vaultSpendCapUsd": 100
+    }
+  ],
+  "mcpServers": {
+    "sap": {
+      "url": "https://mcp.sap.oobeprotocol.ai/mcp",
+      "transport": "streamable-http"
+    },
+    "multihopper": {
+      "url": "https://multihopper.com/api/mcp",
+      "transport": "streamable-http",
+      "headers": {
+        "x-api-key": "${MULTIHOPPER_API_KEY}"
+      }
+    },
+    "aceDataCloud": {
+      "platform": "https://platform.acedata.cloud/",
+      "notes": "Connect Ace MCP inside Steve Capital MCP Workspace for research briefings"
+    }
+  }
+}

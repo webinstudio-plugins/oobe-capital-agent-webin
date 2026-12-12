@@ -1,0 +1,1175 @@
+{
+  "schemaVersion": "1.0.0",
+  "runId": "aegis-2026-12-12T15-18-31-478Z",
+  "generatedAt": "2026-12-12T15:18:33.129Z",
+  "mode": "dry-run",
+  "agentName": "Aegis Capital Agent",
+  "operator": {
+    "studio": "Webin Studio",
+    "email": "support@webinstudio.co.kr",
+    "repository": "https://github.com/webinstudio-plugins/oobe-capital-agent-webin"
+  },
+  "mandate": {
+    "id": "aegis-balanced-carry-v1",
+    "name": "Aegis Balanced Solana Carry & Treasury Routing Mandate",
+    "ownerBusiness": "Webin Studio",
+    "riskProfile": "balanced",
+    "minStableReserveRatio": 0.25,
+    "maxSinglePositionRatio": 0.4,
+    "maxSlippageBps": 50,
+    "maxPriceImpactPct": 0.35,
+    "maxSingleTxUsd": 450,
+    "maxDailySpendUsd": 850,
+    "maxDailyX402BudgetUsd": 1,
+    "minPoolTvlUsd": 25000000,
+    "allowImpermanentLoss": false,
+    "circuitBreakerDrawdownPct": 4,
+    "maxConsecutiveFailures": 3,
+    "profitSweepThresholdUsd": 25,
+    "allowedProtocols": [
+      "kamino-lend",
+      "jito-liquid-staking",
+      "marinade-liquid-staking",
+      "jupiter",
+      "orca-dex",
+      "raydium-amm",
+      "meteora-dlmm",
+      "multihopper",
+      "oobe-sap-mcp"
+    ]
+  },
+  "solana": {
+    "rpcUrl": "https://api.mainnet-beta.solana.com",
+    "cluster": "mainnet-beta",
+    "slot": 480652875,
+    "blockHeight": 458660205,
+    "epoch": 1112,
+    "epochProgressPct": 62.24,
+    "estimatedTps": 2173,
+    "medianPriorityFeeMicroLamports": 0,
+    "rpcLatencyMs": 617,
+    "sapProgramExecutable": true,
+    "sapProgramId": "SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ",
+    "walletAddress": "8aR6ReQTzXCfJfhV7gSbgtxKbVzec6RVURruqUHSb1SZ",
+    "walletBalanceSol": 0,
+    "walletBalanceUsdc": 0,
+    "capturedAt": "2026-12-12T15:18:32.150Z"
+  },
+  "oobeSap": {
+    "pdaManifest": {
+      "programId": "SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ",
+      "globalRegistryPda": "9odFrYBBZq6UQC6aGyzMPNXWJQn55kMtfigzhLg6S6L5",
+      "agentPda": "4qywqR8qVrySUPUE8WD3rRWWC7Yp5TfkxUoxSAQCuQiT",
+      "agentStatsPda": "2t51Wv1qpaRWcUHyKNAPBhVeTMLhrneNxgJttNhBzMev",
+      "pricingMenuPda": "8VZEveXoNWTBAeZBWpYZgfguKeiiUGmc12MuTTc8tbNJ",
+      "memoryVaultPda": "E4AoGxi6BTk5bW8crLm2U1S8bDyHq4oRuSotNivRJmvD",
+      "sessionPda": "2qYg2XGejUz1ih65HaMsdzLpyewDt5fFScnprGPku3wc",
+      "memoryLedgerPda": "Bo7EpReeUnvWtdoQqiJm8EbQe8no9UZ4XaWtefy7zkkP",
+      "escrowV2Pda": "G8JZsL3YDCBY8NYhLaf2yeXT9VmMyughsq8bS9gq6sf2",
+      "treasuryWallet": "J7PyZAGKvprCz4SQ5DKBLAHstJxgVqZcz6kguUoWpP7P",
+      "sessionSeedLabel": "aegis-capital-agent-v1"
+    },
+    "onChainOverview": {
+      "source": "onchain-sap-sdk",
+      "totalAgents": "113",
+      "activeAgents": "113",
+      "totalFeedbacks": "1",
+      "totalTools": 190,
+      "totalVaults": 9,
+      "totalAttestations": 1,
+      "totalCapabilities": 34,
+      "totalProtocols": 15,
+      "authority": "GBLQznn1QMnx64zHXcDguP9yNW9ZfYCVdrY8eDovBvPk",
+      "agentRegisteredOnChain": false
+    },
+    "mcpGateway": {
+      "endpoint": "https://mcp.sap.oobeprotocol.ai/mcp",
+      "connected": true,
+      "sessionId": "6ee903ec-067d-40d5-93f6-641282a2c894",
+      "serverName": "sap-mcp-server",
+      "serverVersion": "0.9.86",
+      "custodyModel": "non-custodial",
+      "totalTools": 453,
+      "topToolFamilies": [
+        {
+          "prefix": "sap_adrena",
+          "count": 39
+        },
+        {
+          "prefix": "sap_phoenix",
+          "count": 26
+        },
+        {
+          "prefix": "sap_fetch",
+          "count": 15
+        },
+        {
+          "prefix": "sap_premium",
+          "count": 15
+        },
+        {
+          "prefix": "sap_backpack",
+          "count": 15
+        },
+        {
+          "prefix": "sap_sns",
+          "count": 13
+        },
+        {
+          "prefix": "sap_perpspad",
+          "count": 12
+        },
+        {
+          "prefix": "sap_x402",
+          "count": 10
+        },
+        {
+          "prefix": "sap_perp",
+          "count": 10
+        },
+        {
+          "prefix": "sap_chat",
+          "count": 8
+        },
+        {
+          "prefix": "sap_agent",
+          "count": 7
+        },
+        {
+          "prefix": "sap_get",
+          "count": 6
+        }
+      ],
+      "agentStartReady": true,
+      "protocolProgramId": "SAPpUhsWLJG1FfkGRcXagEDMrMsWGjbky7AyhGpFETZ",
+      "registrationFeeSol": 0.1,
+      "x402SampleQuote": {
+        "toolName": "sap_get_global_state",
+        "protocol": "x402",
+        "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "amountAtomic": "5000",
+        "amountUsdc": 0.005,
+        "payTo": "J7PyZAGKvprCz4SQ5DKBLAHstJxgVqZcz6kguUoWpP7P",
+        "headerName": "Payment-Signature"
+      },
+      "latencyMs": 1525
+    }
+  },
+  "marketPrices": {
+    "solUsd": 57.95,
+    "jitoSolUsd": 76.24,
+    "mSolUsd": 82.37,
+    "jitoSolPerSol": 1.3156,
+    "mSolPerSol": 1.4214
+  },
+  "jupiterQuotes": [
+    {
+      "pair": "SOL/USDC",
+      "inputMint": "So11111111111111111111111111111111111111112",
+      "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "inputSymbol": "SOL",
+      "outputSymbol": "USDC",
+      "inAmountAtomic": "1000000000",
+      "outAmountAtomic": "57954012",
+      "inAmountHuman": 1,
+      "outAmountHuman": 57.954012,
+      "impliedPrice": 57.954012,
+      "slippageBps": 50,
+      "priceImpactPct": 0.00014,
+      "routeLabels": [
+        "Scorch",
+        "Byreal"
+      ],
+      "routeHops": 2,
+      "apiSource": "https://lite-api.jup.ag/swap/v1/quote",
+      "latencyMs": 171
+    },
+    {
+      "pair": "USDC/JitoSOL",
+      "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "inputSymbol": "USDC",
+      "outputSymbol": "JitoSOL",
+      "inAmountAtomic": "250000000",
+      "outAmountAtomic": "3279322157",
+      "inAmountHuman": 250,
+      "outAmountHuman": 3.279322,
+      "impliedPrice": 0.013117,
+      "slippageBps": 50,
+      "priceImpactPct": 0,
+      "routeLabels": [
+        "OpenBook V2",
+        "JupLend AMM"
+      ],
+      "routeHops": 2,
+      "apiSource": "https://lite-api.jup.ag/swap/v1/quote",
+      "latencyMs": 142
+    },
+    {
+      "pair": "USDC/mSOL",
+      "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "outputMint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "inputSymbol": "USDC",
+      "outputSymbol": "mSOL",
+      "inAmountAtomic": "250000000",
+      "outAmountAtomic": "3035052597",
+      "inAmountHuman": 250,
+      "outAmountHuman": 3.035053,
+      "impliedPrice": 0.01214,
+      "slippageBps": 50,
+      "priceImpactPct": 0,
+      "routeLabels": [
+        "OpenBook V2",
+        "Raydium CLMM"
+      ],
+      "routeHops": 2,
+      "apiSource": "https://lite-api.jup.ag/swap/v1/quote",
+      "latencyMs": 141
+    },
+    {
+      "pair": "USDC/PYUSD",
+      "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "outputMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "inputSymbol": "USDC",
+      "outputSymbol": "PYUSD",
+      "inAmountAtomic": "250000000",
+      "outAmountAtomic": "249953673",
+      "inAmountHuman": 250,
+      "outAmountHuman": 249.953673,
+      "impliedPrice": 0.999815,
+      "slippageBps": 50,
+      "priceImpactPct": 0.0002,
+      "routeLabels": [
+        "Whirlpool"
+      ],
+      "routeHops": 1,
+      "apiSource": "https://lite-api.jup.ag/swap/v1/quote",
+      "latencyMs": 139
+    }
+  ],
+  "yieldOpportunities": [
+    {
+      "poolId": "6d681636-0c6d-5ad3-b05f-46117f1f02ae",
+      "project": "kamino-lend",
+      "protocolDisplayName": "Kamino Lend",
+      "symbol": "USDC",
+      "chain": "Solana",
+      "tvlUsd": 29864176,
+      "apy": 8.004,
+      "apyBase": 8.004,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 61.98,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "36f636df-3783-5b1b-b1c9-493e72cc51f4",
+      "project": "kamino-lend",
+      "protocolDisplayName": "Kamino Lend",
+      "symbol": "PYUSD",
+      "chain": "Solana",
+      "tvlUsd": 101657330,
+      "apy": 8.134,
+      "apyBase": 3.825,
+      "apyReward": 4.309,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 60.89,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "c21ad4e2-bec0-5aed-9588-fc3be164d7f8",
+      "project": "kamino-lend",
+      "protocolDisplayName": "Kamino Lend",
+      "symbol": "USDG",
+      "chain": "Solana",
+      "tvlUsd": 27430612,
+      "apy": 8.609,
+      "apyBase": 6.132,
+      "apyReward": 2.477,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 56.95,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "b3f93865-5ec8-4662-90a0-11808e0aa2bd",
+      "project": "marinade-liquid-staking",
+      "protocolDisplayName": "Marinade Finance",
+      "symbol": "MSOL",
+      "chain": "Solana",
+      "tvlUsd": 126672808,
+      "apy": 5.577,
+      "apyBase": 5.577,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": false,
+      "riskAdjustedScore": 49.48,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "0e7d0722-9054-4907-8593-567b353c0900",
+      "project": "jito-liquid-staking",
+      "protocolDisplayName": "Jito Liquid Staking",
+      "symbol": "JITOSOL",
+      "chain": "Solana",
+      "tvlUsd": 578836257,
+      "apy": 4.99,
+      "apyBase": 4.99,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": false,
+      "riskAdjustedScore": 46.78,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "65be9bac-dea7-5d51-a834-e3ae988c6f0e",
+      "project": "kamino-lend",
+      "protocolDisplayName": "Kamino Lend",
+      "symbol": "WYLDS",
+      "chain": "Solana",
+      "tvlUsd": 63082341,
+      "apy": 3.953,
+      "apyBase": 3.953,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 35.64,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "525b2dab-ea6a-4cbc-a07f-84ce561d1f83",
+      "project": "kamino-lend",
+      "protocolDisplayName": "Kamino Lend",
+      "symbol": "SOL",
+      "chain": "Solana",
+      "tvlUsd": 29524110,
+      "apy": 2.933,
+      "apyBase": 2.933,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": false,
+      "riskAdjustedScore": 19.7,
+      "mandateEligible": true,
+      "rejectionReasons": []
+    },
+    {
+      "poolId": "a5c85bc8-eb41-45c0-a520-d18d7529c0d8",
+      "project": "orca-dex",
+      "protocolDisplayName": "Orca Whirlpools",
+      "symbol": "SOL-USDC",
+      "chain": "Solana",
+      "tvlUsd": 14224145,
+      "apy": 55.345,
+      "apyBase": 55.345,
+      "apyReward": 0,
+      "ilRisk": "yes",
+      "stablecoin": false,
+      "riskAdjustedScore": 100,
+      "mandateEligible": false,
+      "rejectionReasons": [
+        "TVL $14,224,145 below mandate floor $25,000,000",
+        "Impermanent loss risk disallowed by balanced mandate"
+      ]
+    },
+    {
+      "poolId": "ac225670-41bc-48fa-b8d7-32011abc58fe",
+      "project": "orca-dex",
+      "protocolDisplayName": "Orca Whirlpools",
+      "symbol": "USDG-USDC",
+      "chain": "Solana",
+      "tvlUsd": 18460840,
+      "apy": 0.709,
+      "apyBase": 0.709,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 4.91,
+      "mandateEligible": false,
+      "rejectionReasons": [
+        "TVL $18,460,840 below mandate floor $25,000,000"
+      ]
+    },
+    {
+      "poolId": "99203560-4a69-4a67-9dbc-70b78a68a2b9",
+      "project": "orca-dex",
+      "protocolDisplayName": "Orca Whirlpools",
+      "symbol": "PYUSD-USDC",
+      "chain": "Solana",
+      "tvlUsd": 15795079,
+      "apy": 0.464,
+      "apyBase": 0.464,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 3.09,
+      "mandateEligible": false,
+      "rejectionReasons": [
+        "TVL $15,795,079 below mandate floor $25,000,000"
+      ]
+    },
+    {
+      "poolId": "5147b468-e863-45fb-a8d6-592f413f24c6",
+      "project": "kamino-liquidity",
+      "protocolDisplayName": "Kamino Liquidity",
+      "symbol": "PYUSD-USDC",
+      "chain": "Solana",
+      "tvlUsd": 15801130,
+      "apy": 0.41,
+      "apyBase": 0.41,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 2.73,
+      "mandateEligible": false,
+      "rejectionReasons": [
+        "Protocol kamino-liquidity not in mandate allowlist",
+        "TVL $15,801,130 below mandate floor $25,000,000"
+      ]
+    },
+    {
+      "poolId": "d14d4632-727b-47c2-b69a-def5691b4155",
+      "project": "raydium-amm",
+      "protocolDisplayName": "Raydium AMM/CLMM",
+      "symbol": "USD1-USDC",
+      "chain": "Solana",
+      "tvlUsd": 9914601,
+      "apy": 0.44,
+      "apyBase": 0.44,
+      "apyReward": 0,
+      "ilRisk": "no",
+      "stablecoin": true,
+      "riskAdjustedScore": 2.58,
+      "mandateEligible": false,
+      "rejectionReasons": [
+        "TVL $9,914,601 below mandate floor $25,000,000"
+      ]
+    }
+  ],
+  "evaluatedActions": [
+    {
+      "proposal": {
+        "id": "act-01-kamino-stable-carry",
+        "subAgent": "yield-scout",
+        "actionType": "YIELD_DEPOSIT",
+        "protocol": "kamino-lend",
+        "assetIn": "USDC",
+        "assetOut": "USDC",
+        "notionalUsd": 350,
+        "expectedApyPct": 8.004,
+        "slippageBps": 50,
+        "priceImpactPct": 0.0002,
+        "poolTvlUsd": 29864176,
+        "hasImpermanentLoss": false,
+        "rationale": "Deploy 35% NAV into Kamino Lend (USDC) earning 8.00% live APY with zero impermanent loss ($29.9M TVL).",
+        "targetAllocationRatio": 0.35,
+        "sapMcpToolRef": "sap_strategy_allocate"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 350,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "PROTOCOL_ALLOWLIST",
+          "passed": true,
+          "limit": "9 verified Steve Capital protocols",
+          "observed": "kamino-lend",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SLIPPAGE_BPS",
+          "passed": true,
+          "limit": "<= 50 bps",
+          "observed": "50 bps",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_PRICE_IMPACT_PCT",
+          "passed": true,
+          "limit": "<= 0.35%",
+          "observed": "0.0002%",
+          "severity": "INFO"
+        },
+        {
+          "rule": "IMPERMANENT_LOSS_GATE",
+          "passed": true,
+          "limit": "Zero-IL only (balanced mandate)",
+          "observed": "Zero IL",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_POOL_TVL_USD",
+          "passed": true,
+          "limit": ">= $25.0M",
+          "observed": "$29.9M",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_POSITION_CAP",
+          "passed": true,
+          "limit": "<= 40% NAV ($400.00)",
+          "observed": "35.0% NAV ($350.00)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_TX_USD",
+          "passed": true,
+          "limit": "<= $450.00",
+          "observed": "$350.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "DAILY_SPEND_CAP_USD",
+          "passed": true,
+          "limit": "Remaining $850.00 / $850.00",
+          "observed": "$350.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_STABLE_RESERVE_FLOOR",
+          "passed": true,
+          "limit": "Maintain >= $250.00 (25% NAV)",
+          "observed": "Available deployable $750.00",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "APPROVED $350.00 (kamino-lend) — all 10 guardrails passed."
+    },
+    {
+      "proposal": {
+        "id": "act-02-lst-primary-swap",
+        "subAgent": "execution-swap",
+        "actionType": "SWAP_ALLOCATE",
+        "protocol": "marinade-liquid-staking",
+        "assetIn": "USDC",
+        "assetOut": "MSOL",
+        "notionalUsd": 220,
+        "expectedApyPct": 5.577,
+        "slippageBps": 50,
+        "priceImpactPct": 0,
+        "poolTvlUsd": 126672808,
+        "hasImpermanentLoss": false,
+        "rationale": "Route 22% NAV via Jupiter v1 (OpenBook V2 -> Raydium CLMM) into Marinade Finance (MSOL) at 5.58% live staking APY.",
+        "targetAllocationRatio": 0.22,
+        "sapMcpToolRef": "jupiter_universal_swap"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 220,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "PROTOCOL_ALLOWLIST",
+          "passed": true,
+          "limit": "9 verified Steve Capital protocols",
+          "observed": "marinade-liquid-staking",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SLIPPAGE_BPS",
+          "passed": true,
+          "limit": "<= 50 bps",
+          "observed": "50 bps",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_PRICE_IMPACT_PCT",
+          "passed": true,
+          "limit": "<= 0.35%",
+          "observed": "0.0000%",
+          "severity": "INFO"
+        },
+        {
+          "rule": "IMPERMANENT_LOSS_GATE",
+          "passed": true,
+          "limit": "Zero-IL only (balanced mandate)",
+          "observed": "Zero IL",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_POOL_TVL_USD",
+          "passed": true,
+          "limit": ">= $25.0M",
+          "observed": "$126.7M",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_POSITION_CAP",
+          "passed": true,
+          "limit": "<= 40% NAV ($400.00)",
+          "observed": "22.0% NAV ($220.00)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_TX_USD",
+          "passed": true,
+          "limit": "<= $450.00",
+          "observed": "$220.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "DAILY_SPEND_CAP_USD",
+          "passed": true,
+          "limit": "Remaining $500.00 / $850.00",
+          "observed": "$220.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_STABLE_RESERVE_FLOOR",
+          "passed": true,
+          "limit": "Maintain >= $250.00 (25% NAV)",
+          "observed": "Available deployable $400.00",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "APPROVED $220.00 (marinade-liquid-staking) — all 10 guardrails passed."
+    },
+    {
+      "proposal": {
+        "id": "act-03-lst-diversified-swap",
+        "subAgent": "execution-swap",
+        "actionType": "SWAP_ALLOCATE",
+        "protocol": "jito-liquid-staking",
+        "assetIn": "USDC",
+        "assetOut": "JITOSOL",
+        "notionalUsd": 150,
+        "expectedApyPct": 4.99,
+        "slippageBps": 50,
+        "priceImpactPct": 0,
+        "poolTvlUsd": 578836257,
+        "hasImpermanentLoss": false,
+        "rationale": "Diversify 15% NAV into Jito Liquid Staking (JITOSOL) at 4.99% APY to cap single-LST validator risk.",
+        "targetAllocationRatio": 0.15,
+        "sapMcpToolRef": "jupiter_universal_swap"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 150,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "PROTOCOL_ALLOWLIST",
+          "passed": true,
+          "limit": "9 verified Steve Capital protocols",
+          "observed": "jito-liquid-staking",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SLIPPAGE_BPS",
+          "passed": true,
+          "limit": "<= 50 bps",
+          "observed": "50 bps",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_PRICE_IMPACT_PCT",
+          "passed": true,
+          "limit": "<= 0.35%",
+          "observed": "0.0000%",
+          "severity": "INFO"
+        },
+        {
+          "rule": "IMPERMANENT_LOSS_GATE",
+          "passed": true,
+          "limit": "Zero-IL only (balanced mandate)",
+          "observed": "Zero IL",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_POOL_TVL_USD",
+          "passed": true,
+          "limit": ">= $25.0M",
+          "observed": "$578.8M",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_POSITION_CAP",
+          "passed": true,
+          "limit": "<= 40% NAV ($400.00)",
+          "observed": "15.0% NAV ($150.00)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_TX_USD",
+          "passed": true,
+          "limit": "<= $450.00",
+          "observed": "$150.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "DAILY_SPEND_CAP_USD",
+          "passed": true,
+          "limit": "Remaining $280.00 / $850.00",
+          "observed": "$150.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_STABLE_RESERVE_FLOOR",
+          "passed": true,
+          "limit": "Maintain >= $250.00 (25% NAV)",
+          "observed": "Available deployable $180.00",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "APPROVED $150.00 (jito-liquid-staking) — all 10 guardrails passed."
+    },
+    {
+      "proposal": {
+        "id": "act-04-sap-x402-budget",
+        "subAgent": "risk-sentinel",
+        "actionType": "X402_TOOL_CALL",
+        "protocol": "oobe-sap-mcp",
+        "assetIn": "USDC",
+        "assetOut": "SAP_X402_CALL",
+        "notionalUsd": 0.005,
+        "expectedApyPct": 0,
+        "slippageBps": 0,
+        "priceImpactPct": 0,
+        "poolTvlUsd": 0,
+        "hasImpermanentLoss": false,
+        "rationale": "Reserve x402 micropayment ($0.0050 USDC) for SAP MCP hosted verification call within $1.00 daily budget.",
+        "targetAllocationRatio": 0.0001,
+        "sapMcpToolRef": "sap_x402_budget_check"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 0.005,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "PROTOCOL_ALLOWLIST",
+          "passed": true,
+          "limit": "9 verified Steve Capital protocols",
+          "observed": "oobe-sap-mcp",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SLIPPAGE_BPS",
+          "passed": true,
+          "limit": "<= 50 bps",
+          "observed": "0 bps",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_PRICE_IMPACT_PCT",
+          "passed": true,
+          "limit": "<= 0.35%",
+          "observed": "0.0000%",
+          "severity": "INFO"
+        },
+        {
+          "rule": "IMPERMANENT_LOSS_GATE",
+          "passed": true,
+          "limit": "Zero-IL only (balanced mandate)",
+          "observed": "Zero IL",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_POOL_TVL_USD",
+          "passed": true,
+          "limit": "N/A",
+          "observed": "Non-pool route",
+          "severity": "INFO"
+        },
+        {
+          "rule": "DAILY_X402_BUDGET",
+          "passed": true,
+          "limit": "<= $1.000 USDC/day",
+          "observed": "$0.0050 USDC",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "Approved x402 micropayment ($0.0050 USDC) within daily budget."
+    },
+    {
+      "proposal": {
+        "id": "act-05-multihopper-sweep",
+        "subAgent": "treasury-router",
+        "actionType": "MULTIHOPPER_SWEEP",
+        "protocol": "multihopper",
+        "assetIn": "USDC",
+        "assetOut": "USDC (TRM-Screened 3-Hop)",
+        "notionalUsd": 35,
+        "expectedApyPct": 0,
+        "slippageBps": 0,
+        "priceImpactPct": 0,
+        "poolTvlUsd": 0,
+        "hasImpermanentLoss": false,
+        "rationale": "Schedule non-custodial 3-hop TRM Labs-screened profit sweep to operator treasury via MultiHopper MCP once realized yield crosses $25 threshold.",
+        "targetAllocationRatio": 0.035,
+        "sapMcpToolRef": "multihopper_estimate_transfer"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 35,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "PROTOCOL_ALLOWLIST",
+          "passed": true,
+          "limit": "9 verified Steve Capital protocols",
+          "observed": "multihopper",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SLIPPAGE_BPS",
+          "passed": true,
+          "limit": "<= 50 bps",
+          "observed": "0 bps",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_PRICE_IMPACT_PCT",
+          "passed": true,
+          "limit": "<= 0.35%",
+          "observed": "0.0000%",
+          "severity": "INFO"
+        },
+        {
+          "rule": "IMPERMANENT_LOSS_GATE",
+          "passed": true,
+          "limit": "Zero-IL only (balanced mandate)",
+          "observed": "Zero IL",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_POOL_TVL_USD",
+          "passed": true,
+          "limit": "N/A",
+          "observed": "Non-pool route",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_POSITION_CAP",
+          "passed": true,
+          "limit": "<= 40% NAV ($400.00)",
+          "observed": "3.5% NAV ($35.00)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MAX_SINGLE_TX_USD",
+          "passed": true,
+          "limit": "<= $450.00",
+          "observed": "$35.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "DAILY_SPEND_CAP_USD",
+          "passed": true,
+          "limit": "Remaining $130.00 / $850.00",
+          "observed": "$35.00",
+          "severity": "INFO"
+        },
+        {
+          "rule": "MIN_STABLE_RESERVE_FLOOR",
+          "passed": true,
+          "limit": "Maintain >= $250.00 (25% NAV)",
+          "observed": "Available deployable $35.00",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "APPROVED $35.00 (multihopper) — all 10 guardrails passed."
+    },
+    {
+      "proposal": {
+        "id": "act-06-usdc-reserve-floor",
+        "subAgent": "risk-sentinel",
+        "actionType": "HOLD_RESERVE",
+        "protocol": "jupiter",
+        "assetIn": "USDC",
+        "assetOut": "USDC",
+        "notionalUsd": 280,
+        "expectedApyPct": 0,
+        "slippageBps": 0,
+        "priceImpactPct": 0,
+        "poolTvlUsd": 0,
+        "hasImpermanentLoss": false,
+        "rationale": "Retain 28% NAV in liquid USDC reserve buffer (exceeding 25% mandate floor) for instant rebalancing and drawdown absorption.",
+        "targetAllocationRatio": 0.28,
+        "sapMcpToolRef": "sap_vault_reserve_guard"
+      },
+      "verdict": "APPROVED",
+      "approvedNotionalUsd": 280,
+      "checks": [
+        {
+          "rule": "CIRCUIT_BREAKER",
+          "passed": true,
+          "limit": "Drawdown < 4% & Failures < 3",
+          "observed": "OK (DD 0.00%, Failures 0)",
+          "severity": "INFO"
+        },
+        {
+          "rule": "RESERVE_PRESERVATION",
+          "passed": true,
+          "limit": ">= 25% NAV",
+          "observed": "$280.00 USDC reserve maintained",
+          "severity": "INFO"
+        }
+      ],
+      "summary": "Approved stablecoin liquidity reserve hold ($280.00 USDC)."
+    }
+  ],
+  "stressTests": [
+    {
+      "scenarioName": "Slippage & Impact Spike Guard",
+      "description": "Blocks swap proposing 185 bps slippage & 0.92% impact (mandate limits: 50 bps / 0.35%)",
+      "expectedVerdict": "VETOED",
+      "actualVerdict": "VETOED",
+      "passed": true,
+      "triggeredRules": [
+        "MAX_SLIPPAGE_BPS",
+        "MAX_PRICE_IMPACT_PCT"
+      ]
+    },
+    {
+      "scenarioName": "Protocol Allowlist, TVL & IL Gate",
+      "description": "Blocks unverified $1.2M TVL farm with impermanent loss risk",
+      "expectedVerdict": "VETOED",
+      "actualVerdict": "VETOED",
+      "passed": true,
+      "triggeredRules": [
+        "PROTOCOL_ALLOWLIST",
+        "IMPERMANENT_LOSS_GATE",
+        "MIN_POOL_TVL_USD"
+      ]
+    },
+    {
+      "scenarioName": "Concentration Cap Enforcement",
+      "description": "Blocks 72% single-vault allocation exceeding 40% mandate cap",
+      "expectedVerdict": "VETOED",
+      "actualVerdict": "VETOED",
+      "passed": true,
+      "triggeredRules": [
+        "MAX_SINGLE_POSITION_CAP",
+        "MAX_SINGLE_TX_USD"
+      ]
+    },
+    {
+      "scenarioName": "Drawdown Circuit Breaker Halt",
+      "description": "Auto-halts all autonomous execution when drawdown (5.2%) breaches 4.0% limit",
+      "expectedVerdict": "CIRCUIT_BREAKER_TRIPPED",
+      "actualVerdict": "CIRCUIT_BREAKER_TRIPPED",
+      "passed": true,
+      "triggeredRules": [
+        "CIRCUIT_BREAKER"
+      ]
+    }
+  ],
+  "portfolio": {
+    "initialCapitalUsd": 1000,
+    "deployedUsd": 720,
+    "stableReserveUsd": 280,
+    "stableReservePct": 28,
+    "weightedExpectedApyPct": 4.777,
+    "projectedAnnualYieldUsd": 47.77,
+    "projectedMonthlyYieldUsd": 3.98,
+    "positions": [
+      {
+        "bucket": "kamino-lend (USDC)",
+        "protocol": "kamino-lend",
+        "asset": "USDC",
+        "allocationUsd": 350,
+        "weightPct": 35,
+        "expectedApyPct": 8.004,
+        "category": "stable-yield"
+      },
+      {
+        "bucket": "LST Carry (MSOL)",
+        "protocol": "marinade-liquid-staking",
+        "asset": "MSOL",
+        "allocationUsd": 220,
+        "weightPct": 22,
+        "expectedApyPct": 5.577,
+        "category": "liquid-staking"
+      },
+      {
+        "bucket": "LST Carry (JITOSOL)",
+        "protocol": "jito-liquid-staking",
+        "asset": "JITOSOL",
+        "allocationUsd": 150,
+        "weightPct": 15,
+        "expectedApyPct": 4.99,
+        "category": "liquid-staking"
+      },
+      {
+        "bucket": "Liquid USDC Reserve Buffer",
+        "protocol": "steve-capital-vault",
+        "asset": "USDC",
+        "allocationUsd": 280,
+        "weightPct": 28,
+        "expectedApyPct": 0,
+        "category": "stable-reserve"
+      }
+    ]
+  },
+  "multiHopperRoute": {
+    "mode": "deterministic-dry-run",
+    "mcpEndpoint": "https://multihopper.com/api/mcp",
+    "apiBase": "https://multihopper.com",
+    "transferId": "mh_dryrun_6e5803372751",
+    "complianceProvider": "TRM Labs",
+    "complianceScreened": true,
+    "tokenSymbol": "USDC",
+    "principalUsd": 35,
+    "hopCount": 3,
+    "hops": [
+      {
+        "step": 1,
+        "hopLabel": "Entry Vault -> TRM Screened Relay Hop A",
+        "delaySeconds": 15,
+        "splitPct": 33
+      },
+      {
+        "step": 2,
+        "hopLabel": "Relay Hop A -> Relay Hop B",
+        "delaySeconds": 90,
+        "splitPct": 33
+      },
+      {
+        "step": 3,
+        "hopLabel": "Relay Hop B -> Treasury Settlement",
+        "delaySeconds": 135,
+        "splitPct": 100
+      }
+    ],
+    "protocolFeePct": 0.5,
+    "protocolFeeUsd": 0.175,
+    "builderRevSharePct": 0.25,
+    "builderRevShareUsd": 0.0875,
+    "netDeliveredUsd": 34.825,
+    "destinationWallet": "8aR6ReQTzXCfJfhV7gSbgtxKbVzec6RVURruqUHSb1SZ",
+    "mcpCallSequence": [
+      "list_hop_library (GET /api/v1/hop-library)",
+      "estimate_transfer (POST /api/v1/transfers/estimate)",
+      "create_transfer (POST /api/v1/transfers)",
+      "prepare_transfer (POST /api/v1/transfers/:id/prepare)",
+      "sign_and_broadcast (Local Non-Custodial Signer — keys never leave client)",
+      "confirm_broadcast (POST /api/v1/transfers/:id/confirm-broadcast)"
+    ],
+    "status": "ESTIMATED_DRY_RUN"
+  },
+  "aceResearch": {
+    "mode": "offline-brief",
+    "platformUrl": "https://platform.acedata.cloud/",
+    "paidRequestsCompleted": 0,
+    "paidRequestsRequiredForSideTrack": 5,
+    "headline": "On-Chain Telemetry Regime: NEUTRAL_CARRY — SOL $57.95",
+    "marketRegime": "NEUTRAL_CARRY",
+    "bulletInsights": [
+      "SOL spot liquidity healthy at $57.95 USDC (avg Jupiter v1 route impact 0.0001%).",
+      "Top mandate-eligible stable carry: Kamino Lend USDC at 8.00% APY ($29.9M TVL, zero IL).",
+      "Top liquid-staking carry: Marinade Finance MSOL at 5.58% APY ($126.7M TVL).",
+      "MultiHopper non-custodial TRM-screened profit sweeps armed for excess carry above $25 threshold."
+    ]
+  },
+  "auditTrail": {
+    "hashAlgorithm": "SHA-256",
+    "entryCount": 6,
+    "merkleRoot": "9ca5af6b9f759d169415ee14399686edf01ecae810bc71f6a75d5fce5c869c11",
+    "sapLedgerPdaTarget": "Bo7EpReeUnvWtdoQqiJm8EbQe8no9UZ4XaWtefy7zkkP",
+    "receipts": [
+      {
+        "sequence": 1,
+        "timestamp": "2026-12-12T15:18:33.128Z",
+        "actionId": "act-01-kamino-stable-carry",
+        "subAgent": "yield-scout",
+        "verdict": "APPROVED",
+        "notionalUsd": 350,
+        "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "decisionHash": "3b8f8160391b4754440c88ed39ebd2ffbdda08ff72959772956935cdd0cea66a"
+      },
+      {
+        "sequence": 2,
+        "timestamp": "2026-12-12T15:18:33.129Z",
+        "actionId": "act-02-lst-primary-swap",
+        "subAgent": "execution-swap",
+        "verdict": "APPROVED",
+        "notionalUsd": 220,
+        "prevHash": "3b8f8160391b4754440c88ed39ebd2ffbdda08ff72959772956935cdd0cea66a",
+        "decisionHash": "556be0329843d7a0181a76c9adc4fd07f45f6d2ca8a9970791e49ed328c64c5f"
+      },
+      {
+        "sequence": 3,
+        "timestamp": "2026-12-12T15:18:33.129Z",
+        "actionId": "act-03-lst-diversified-swap",
+        "subAgent": "execution-swap",
+        "verdict": "APPROVED",
+        "notionalUsd": 150,
+        "prevHash": "556be0329843d7a0181a76c9adc4fd07f45f6d2ca8a9970791e49ed328c64c5f",
+        "decisionHash": "a396636d10d62f96fd3d90e90c38226ba1d63d369147a2b430d428faaec8a518"
+      },
+      {
+        "sequence": 4,
+        "timestamp": "2026-12-12T15:18:33.129Z",
+        "actionId": "act-04-sap-x402-budget",
+        "subAgent": "risk-sentinel",
+        "verdict": "APPROVED",
+        "notionalUsd": 0.005,
+        "prevHash": "a396636d10d62f96fd3d90e90c38226ba1d63d369147a2b430d428faaec8a518",
+        "decisionHash": "65cd0b14f4a19ad16b2e9dbc27dacecc1b7b093321107be114e9be559b779ac7"
+      },
+      {
+        "sequence": 5,
+        "timestamp": "2026-12-12T15:18:33.129Z",
+        "actionId": "act-05-multihopper-sweep",
+        "subAgent": "treasury-router",
+        "verdict": "APPROVED",
+        "notionalUsd": 35,
+        "prevHash": "65cd0b14f4a19ad16b2e9dbc27dacecc1b7b093321107be114e9be559b779ac7",
+        "decisionHash": "f0b92e11b7f868c5283e9c18b11379b094a403eb151035753bac2654d4d81ed9"
+      },
+      {
+        "sequence": 6,
+        "timestamp": "2026-12-12T15:18:33.129Z",
+        "actionId": "act-06-usdc-reserve-floor",
+        "subAgent": "risk-sentinel",
+        "verdict": "APPROVED",
+        "notionalUsd": 280,
+        "prevHash": "f0b92e11b7f868c5283e9c18b11379b094a403eb151035753bac2654d4d81ed9",
+        "decisionHash": "4ba2eac22b787c6780a6afa7e885949827a3b2f4900addfdd2e14161c8c2bb3f"
+      }
+    ]
+  },
+  "circuitBreaker": {
+    "tripped": false,
+    "reason": null,
+    "currentDrawdownPct": 0,
+    "consecutiveFailures": 0,
+    "dailySpendUsedUsd": 755,
+    "dailyX402SpendUsedUsd": 0.005
+  }
+}

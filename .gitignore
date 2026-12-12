@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+# Keep generated test_outputs/simulation_run.json and assets/*.png for judge verification
